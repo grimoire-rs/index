@@ -1,4 +1,5 @@
 {
+  "created": "2026-12-08T17:16:04+01:00",
   "description": "Use when the user asks to run a retrospective over recorded agent friction, consolidate the retro inbox into ledger findings and proposed skill or project-config edits, or import a handwritten friction log; also run at a goal loop's retro checkpoints.",
   "keywords": [
     "retro",
@@ -9,6 +10,7 @@
     "self-improvement"
   ],
   "kind": "skill",
+  "license": "Apache-2.0",
   "name": "hex-retro",
   "owner": {
     "github": "michael-herwig",

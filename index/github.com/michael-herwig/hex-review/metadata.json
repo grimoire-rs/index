@@ -1,5 +1,6 @@
 {
-  "description": "Tiered adversarial review orchestrator for a working tree, branch diff, pull request, or plan/markdown artifact before it lands on main — a staged reviewer panel (spec, quality, security, performance, docs), root-cause analysis, and a cross-model adversarial pass (codex, medium and up) scale with diff size via tier (low|medium|high|xhigh|max, auto by default). Use for pre-merge checks, code review, branch or PR review, diff review, plan or ADR review, adversarial review, root-cause analysis, or any \"review this before I merge\" request. Never edits the code or diff under review, and never commits — its writes are the plan's Status block, an append-only convergence check, and — on an approved, converged fold — the resolved spec file and a fold receipt; the fix loop is /hex-execute's job.",
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Use when the user asks to review a working tree, branch diff, pull request, or plan, ADR or markdown artifact before it lands on main - a pre-merge check, code review, branch or PR review, diff review, plan or ADR review, adversarial review, root-cause analysis, or \"review this before I merge\". Optional tier low|medium|high|xhigh|max, auto by default.",
   "keywords": [
     "review",
     "swarm",
@@ -10,6 +11,7 @@
     "verdict"
   ],
   "kind": "skill",
+  "license": "Apache-2.0",
   "name": "hex-review",
   "owner": {
     "github": "michael-herwig",
@@ -18,5 +20,5 @@
   "ref": "ghcr.io/michael-herwig/arcana/hex-review",
   "repository": "https://github.com/michael-herwig/arcana",
   "schema": 1,
-  "summary": "Tiered swarm review — diff or artifact to verdict via adversarial reviewer panel"
+  "summary": "Tiered review - diff or artifact to verdict via a client finder, hex gates and a hex seat, or the reviewer panel"
 }

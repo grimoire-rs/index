@@ -1,0 +1,21 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "hex architecture-explorer worker. Discover the live architecture of a feature area before design or planning: module map, dependency graph, active patterns, reusable code, local conventions. Spawned by hex orchestrators with a brief; model and effort come with each spawn.",
+  "keywords": [
+    "hex",
+    "worker",
+    "agent",
+    "architecture-explorer"
+  ],
+  "kind": "agent",
+  "license": "Apache-2.0",
+  "name": "hex-architecture-explorer",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-architecture-explorer",
+  "repository": "https://github.com/michael-herwig/arcana",
+  "schema": 1,
+  "summary": "hex architecture-explorer worker definition"
+}

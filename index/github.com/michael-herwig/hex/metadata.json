@@ -1,4 +1,5 @@
 {
+  "created": "2026-12-08T17:16:04+01:00",
   "description": "Swarm orchestration bundle: four orchestrator skills covering the full feature lifecycle - planning, contract-first TDD execution, adversarial review, and architecture design. Execution runs parallel pipelines of fresh steps with two counted full gates per run; planning, review and architecture scale worker count and review breadth via a low|medium|high|xhigh|max tier (auto default, max explicit only) plus single-axis overlays. Fronted by a pre-plan discussion mode that talks a problem through before any plan exists, joined by a goal-loop command that turns a settled goal into a goal file and a paste-ready autonomous-run prompt, closed by a branch-finalization command that verifies, recomposes and, after one approval gate, force-pushes a review-approved feature branch - degrading to a local-only run where no forge CLI is present, joined by a retro skill that consolidates recorded friction into a committed ledger and proposals, and backed by an always-on rule that re-anchors hex state from files after context loss.",
   "keywords": [
     "swarm",
@@ -18,6 +19,7 @@
     "ledger"
   ],
   "kind": "bundle",
+  "license": "Apache-2.0",
   "name": "hex",
   "owner": {
     "github": "michael-herwig",

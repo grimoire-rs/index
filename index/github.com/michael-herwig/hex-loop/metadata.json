@@ -1,5 +1,6 @@
 {
-  "description": "Use when a settled goal — a discussion, ADR, plan, spec, PR, issue, or existing goal file — should run to completion unattended, and the user wants its goal file plus one paste-ready autonomous-loop prompt for a coding-agent client.",
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Use when the user invokes /hex-loop to turn a settled discussion, ADR, plan, spec, pull request, issue or goal file into a goal file and one paste-ready prompt for an unattended run.",
   "keywords": [
     "goal",
     "loop",
@@ -11,6 +12,7 @@
     "done criteria"
   ],
   "kind": "skill",
+  "license": "Apache-2.0",
   "name": "hex-loop",
   "owner": {
     "github": "michael-herwig",

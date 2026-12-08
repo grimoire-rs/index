@@ -1,5 +1,6 @@
 {
-  "description": "Multi-agent execution orchestrator — implements an approved hex-plan artifact (or a free-text task) as parallel pipelines of serial steps cut along contracts, merges them onto a feature branch, runs one integration gate concurrent with one review, and hands to /hex-finalize. Use to execute, implement, build, or run an approved plan, resume an interrupted execution, or turn a design into tested, reviewed, committed code.",
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Use when the user asks to execute, implement, build or run an approved hex plan, to resume an interrupted execution, or to turn an approved plan into tested, reviewed, committed code on a feature branch.",
   "keywords": [
     "execution",
     "swarm",
@@ -7,9 +8,11 @@
     "tdd",
     "implementation",
     "pipelines",
-    "worktrees"
+    "worktrees",
+    "workflow"
   ],
   "kind": "skill",
+  "license": "Apache-2.0",
   "name": "hex-execute",
   "owner": {
     "github": "michael-herwig",
@@ -18,5 +21,5 @@
   "ref": "ghcr.io/michael-herwig/arcana/hex-execute",
   "repository": "https://github.com/michael-herwig/arcana",
   "schema": 1,
-  "summary": "Swarm execution — plan artifact to reviewed, gated branch"
+  "summary": "Swarm execution — approved plan to reviewed, gated branch"
 }

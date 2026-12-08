@@ -1,0 +1,21 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "hex reviewer worker. Diff-scoped review. Spawned by hex orchestrators with a brief; model and effort come with each spawn.",
+  "keywords": [
+    "hex",
+    "worker",
+    "agent",
+    "reviewer"
+  ],
+  "kind": "agent",
+  "license": "Apache-2.0",
+  "name": "hex-reviewer",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-reviewer",
+  "repository": "https://github.com/michael-herwig/arcana",
+  "schema": 1,
+  "summary": "hex reviewer worker definition"
+}

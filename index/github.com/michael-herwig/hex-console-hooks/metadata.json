@@ -1,0 +1,12 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Reports session activity to the hex console: one native mcp_tool handler per hook event, each calling the unlisted hex_hook_ingest tool of the hex-mcp server in the same session, except the prompt and the question answer, which run `hex hook` through ocx so the console can witness typed text. Needs the hex-mcp server from the hex-console bundle and ocx on PATH. Hooks stay off until options.experimental.hooks is set.",
+  "kind": "hook",
+  "name": "hex-console-hooks",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-console-hooks",
+  "schema": 1
+}

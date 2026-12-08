@@ -1,0 +1,21 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "hex simulator worker. Usage simulation: act as one user pattern against the built artifact or the drafted design, and report what that user would trip over. Spawned by hex orchestrators with a brief; model and effort come with each spawn.",
+  "keywords": [
+    "hex",
+    "worker",
+    "agent",
+    "simulator"
+  ],
+  "kind": "agent",
+  "license": "Apache-2.0",
+  "name": "hex-simulator",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-simulator",
+  "repository": "https://github.com/michael-herwig/arcana",
+  "schema": 1,
+  "summary": "hex simulator worker definition"
+}

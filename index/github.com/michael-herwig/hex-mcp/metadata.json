@@ -1,0 +1,14 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Hex records, state and gates over MCP, served by the hex binary from the ocx package ocx.sh/arcana/hex.",
+  "kind": "mcp",
+  "name": "hex-mcp",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-mcp",
+  "repository": "https://github.com/michael-herwig/arcana",
+  "schema": 1,
+  "summary": "hex as an MCP server"
+}

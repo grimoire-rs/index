@@ -1,0 +1,21 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "hex architect worker. Complex design decisions and trade-off analysis: ADRs, API/data contracts, boundary calls. Spawned by hex orchestrators with a brief; model and effort come with each spawn.",
+  "keywords": [
+    "hex",
+    "worker",
+    "agent",
+    "architect"
+  ],
+  "kind": "agent",
+  "license": "Apache-2.0",
+  "name": "hex-architect-worker",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-architect-worker",
+  "repository": "https://github.com/michael-herwig/arcana",
+  "schema": 1,
+  "summary": "hex architect worker definition"
+}
