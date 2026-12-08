@@ -1,4 +1,5 @@
 {
+  "created": "2026-12-08T17:16:04+01:00",
   "description": "nox reviews a code diff — or a plan artifact — under a different AI harness than the one that wrote it, headlessly. The review never runs in your checkout. nox builds a pair of synthetic commits with every instruction file, hook, credential and agent-config file neutralized in the tree, checks the target out into an ephemeral git worktree it owns, and spawns the reviewing harness there under a minimal environment — so the reviewer sees the change and not the repository's own instructions. Ships the skill plus a zero-dependency Python zipapp it shells to; findings come back as prose, stamped untrusted.",
   "keywords": [
     "review",
@@ -11,6 +12,7 @@
     "isolation"
   ],
   "kind": "bundle",
+  "license": "Apache-2.0",
   "name": "nox",
   "owner": {
     "github": "michael-herwig",

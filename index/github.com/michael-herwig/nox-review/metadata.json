@@ -1,4 +1,5 @@
 {
+  "created": "2026-12-08T17:16:04+01:00",
   "description": "Run an adversarial review of a code diff or a plan artifact under a second AI harness, headlessly, from an ephemeral git worktree with the repository's own instruction, hook and credential files removed. Use when a change needs a reviewer that did not write it, when a cross-model second opinion is wanted before something lands, or when a plan or an ADR should be argued against by a different model.",
   "keywords": [
     "review",
@@ -11,6 +12,7 @@
     "isolation"
   ],
   "kind": "skill",
+  "license": "Apache-2.0",
   "name": "nox-review",
   "owner": {
     "github": "michael-herwig",
