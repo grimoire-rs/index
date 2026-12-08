@@ -1,6 +1,6 @@
 {
-  "created": "2026-10-28T10:35:49+01:00",
-  "description": "Observer example: appends one line per tool call and per session start to a log file outside the repository. Cannot block, alter, or delay anything — the observer tier's response is discarded by design. Writes only to $GRIM_EXAMPLE_LOG (default: a file under $TMPDIR).",
+  "created": "2026-12-05T09:20:58+01:00",
+  "description": "Observer example: appends one line per tool call and per session start to a log file outside the repository. Cannot block, alter, or delay anything — an observer may add context and a user message, never a verdict, rewrite or stop. Writes only to $GRIM_EXAMPLE_LOG (default: a file under $TMPDIR).",
   "kind": "hook",
   "name": "tool-call-logger",
   "owner": {
