@@ -8,6 +8,7 @@
   "installDocsUrl": "https://grimoire.rs/installation.html",
   "repoUrl": "https://github.com/grimoire-rs/index",
   "favicon": "/favicon.svg",
+  "pageCap": 524288,
   "install": [
     {
       "os": "Linux / macOS",
