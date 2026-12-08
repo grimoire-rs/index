@@ -1,5 +1,6 @@
 {
-  "description": "Tiered multi-agent planning orchestrator — decomposes a feature, issue, or PR into a contract-first TDD plan through discover, research, design, decompose, and adversarial-review phases. Use for multi-step feature planning, task decomposition, swarm planning, multi-perspective research, meta-plan preview, or ADR scaffolding. Tier (low|medium|high|xhigh|max, auto by default) scales research depth, whether an architect designs, and review breadth.",
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Use when the user asks to plan a feature, issue, PR or multi-step task, to decompose work into a contract-first TDD plan, to run swarm or multi-perspective planning, to preview a meta-plan, or to scaffold an ADR. Optional tier low|medium|high|xhigh|max, auto by default.",
   "keywords": [
     "planning",
     "swarm",
@@ -10,6 +11,7 @@
     "tdd"
   ],
   "kind": "skill",
+  "license": "Apache-2.0",
   "name": "hex-plan",
   "owner": {
     "github": "michael-herwig",

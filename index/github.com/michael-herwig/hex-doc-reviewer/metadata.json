@@ -1,0 +1,21 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "hex doc-reviewer worker. Detect documentation drift: cross-reference changed source against the docs that should track it, report gaps with severity. Spawned by hex orchestrators with a brief; model and effort come with each spawn.",
+  "keywords": [
+    "hex",
+    "worker",
+    "agent",
+    "doc-reviewer"
+  ],
+  "kind": "agent",
+  "license": "Apache-2.0",
+  "name": "hex-doc-reviewer",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-doc-reviewer",
+  "repository": "https://github.com/michael-herwig/arcana",
+  "schema": 1,
+  "summary": "hex doc-reviewer worker definition"
+}

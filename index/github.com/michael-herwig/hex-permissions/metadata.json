@@ -1,0 +1,15 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Claude Code permission rules for hex: allow the pinned hex spine call, ask before a forge merge or a push of the default branch.",
+  "kind": "settings",
+  "license": "Apache-2.0",
+  "name": "hex-permissions",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-permissions",
+  "repository": "https://github.com/michael-herwig/arcana",
+  "schema": 1,
+  "summary": "Allow the hex spine call; ask before merging or pushing main"
+}

@@ -1,5 +1,6 @@
 {
-  "description": "Use when the user says \"let's just discuss this, don't edit anything yet\", wants to think a fuzzy problem out loud, or asks to talk something through before a plan or ADR starts. Pre-plan discussion mode — answers first, then fires an automatic entry recon wave, elaborates the ask in dependency-batched questions, pushes back with a structured grill, and captures what was settled in a discussion artifact.",
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Use when the user says \"let's just discuss this, don't edit anything yet\", wants to think a fuzzy problem out loud, or asks to talk something through before a plan or ADR starts.",
   "keywords": [
     "discuss",
     "discussion",
@@ -11,6 +12,7 @@
     "research"
   ],
   "kind": "skill",
+  "license": "Apache-2.0",
   "name": "hex-discuss",
   "owner": {
     "github": "michael-herwig",

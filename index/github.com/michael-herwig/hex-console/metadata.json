@@ -1,0 +1,24 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "The hex web console: the hex-mcp server (hex records, state and gates over MCP, with the console served on a local port) and the hex-console-hooks artifact that reports session activity to it. Needs ocx on PATH, because the server starts through the ocx package ocx.sh/arcana/hex. Run hex doctor once after install to check ocx and the package. Hooks stay off until options.experimental.hooks is set. Does not include the hex skills; add the hex bundle for those.",
+  "keywords": [
+    "hex",
+    "console",
+    "web",
+    "mcp",
+    "hooks",
+    "activity",
+    "claude-code"
+  ],
+  "kind": "bundle",
+  "license": "Apache-2.0",
+  "name": "hex-console",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-console",
+  "repository": "https://github.com/michael-herwig/arcana",
+  "schema": 1,
+  "summary": "Opt-in hex web console: MCP server and activity hooks"
+}

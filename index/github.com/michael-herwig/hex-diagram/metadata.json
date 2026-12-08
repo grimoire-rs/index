@@ -1,0 +1,28 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Use when a record, plan, ADR, discussion, review or answer explains flow, order, lifecycle, structure, a data model or an architecture in prose or ASCII art; when the user asks to draw, sketch or diagram something (flowchart, activity, sequence, state, class, UML, ER, data model, C4, architecture, gantt, timeline); or when a Mermaid block fails `hex lint`.",
+  "keywords": [
+    "diagram",
+    "mermaid",
+    "flowchart",
+    "sequence",
+    "state",
+    "class",
+    "er",
+    "c4",
+    "uml",
+    "architecture",
+    "data-model"
+  ],
+  "kind": "skill",
+  "license": "Apache-2.0",
+  "name": "hex-diagram",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-diagram",
+  "repository": "https://github.com/michael-herwig/arcana",
+  "schema": 1,
+  "summary": "Draw Mermaid diagrams in hex records - type choice, limits, lint loop"
+}

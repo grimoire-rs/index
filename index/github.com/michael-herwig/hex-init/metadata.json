@@ -1,5 +1,6 @@
 {
-  "description": "Initialize or reconfigure a project for the hex swarm - audits project context (CLAUDE.md/AGENTS.md) for the knowledge the orchestrators need (how to verify, spec/plan conventions), provisions what is missing into project context, optionally seeds default templates, and bootstraps the AI-maintained swarm memory at .agents/memory/hex.md (cached pointers, orchestration preferences, perspectives of interest). Re-entrant - run again anytime to re-audit pointers or change the setup.",
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Use when the user explicitly runs /hex-init, asks to set up or reconfigure a project for the hex swarm, wants the project context (CLAUDE.md, AGENTS.md) audited for what the orchestrators need, wants default templates or model classes provisioned, or wants to create or change a workflow fork. Re-entrant; run again any time to re-audit.",
   "keywords": [
     "init",
     "setup",
@@ -10,6 +11,7 @@
     "onboarding"
   ],
   "kind": "skill",
+  "license": "Apache-2.0",
   "name": "hex-init",
   "owner": {
     "github": "michael-herwig",

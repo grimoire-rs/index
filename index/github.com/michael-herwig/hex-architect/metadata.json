@@ -1,5 +1,6 @@
 {
-  "description": "Tiered architecture-decision orchestrator — evaluates trade-offs and produces ADRs or system designs through discover, research, design, and adversarial-review phases. Use for architecture decisions, ADRs, system design, trade-off analysis between approaches, one-way-door decisions, C4-level design, or NFR evaluation (scalability, availability, latency, security, cost, operability). Tier (low|medium|high|xhigh|max, auto by default) scales whether the design is delegated to an architect worker and review breadth; research is 0-1 axis unless the user asks for more.",
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Use for architecture decisions, ADRs, system design, trade-off analysis between approaches, one-way-door decisions, C4-level design, or NFR evaluation (scalability, availability, latency, security, cost, operability), and when a handed-off discussion dossier is the input. Optional tier low|medium|high|xhigh|max, auto by default.",
   "keywords": [
     "architecture",
     "adr",
@@ -10,6 +11,7 @@
     "c4"
   ],
   "kind": "skill",
+  "license": "Apache-2.0",
   "name": "hex-architect",
   "owner": {
     "github": "michael-herwig",

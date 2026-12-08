@@ -1,4 +1,5 @@
 {
+  "created": "2026-12-08T17:16:04+01:00",
   "description": "Shared reference library for the hex swarm-orchestration bundle - worker role registry, model capability matrix, swarm protocol vocabulary, and the .agents/memory/hex.md memory spec. Not invoked directly; the hex-plan, hex-execute, hex-review, hex-architect, and hex-init skills link into it.",
   "keywords": [
     "swarm",
@@ -10,6 +11,7 @@
     "library"
   ],
   "kind": "skill",
+  "license": "Apache-2.0",
   "name": "hex-core",
   "owner": {
     "github": "michael-herwig",

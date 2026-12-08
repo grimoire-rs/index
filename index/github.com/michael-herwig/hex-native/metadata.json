@@ -1,0 +1,27 @@
+{
+  "created": "2026-12-08T17:16:04+01:00",
+  "description": "Opt-in native enforcement for hex: the hex-guard hook (finalize lock, never merge or push the default branch, discussion edit lock, goal-loop gate files and Stop gate) and the hex-permissions settings (ask rules for forge merges and default-branch pushes), and the nine hex worker agent definitions (hex-explorer, hex-architecture-explorer, hex-researcher, hex-reviewer, hex-doc-reviewer, hex-simulator, hex-architect-worker, hex-builder, hex-tester), generated from the worker role text; they carry no model or effort, every spawn passes them. Guards fail open and are hardening above the hex spine checks, never the only enforcement. Needs grim 0.17 or later; older grim refuses the whole bundle. Hooks and settings stay off until options.experimental.hooks and options.experimental.settings are set. Does not include the hex skills.",
+  "keywords": [
+    "hex",
+    "guard",
+    "hook",
+    "permissions",
+    "agents",
+    "workers",
+    "finalize",
+    "default-branch",
+    "safety",
+    "claude-code"
+  ],
+  "kind": "bundle",
+  "license": "Apache-2.0",
+  "name": "hex-native",
+  "owner": {
+    "github": "michael-herwig",
+    "id": 3511590
+  },
+  "ref": "ghcr.io/michael-herwig/arcana/hex-native",
+  "repository": "https://github.com/michael-herwig/arcana",
+  "schema": 1,
+  "summary": "Opt-in guard hook, permission rules and worker agents for hex"
+}
