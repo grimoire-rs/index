@@ -5,7 +5,7 @@
 | Path | Purpose |
 |------|---------|
 | `index/` | Package pointers (`metadata.json` per package) — see [README](./README.md) |
-| `enrich/` | Registry-refreshed sidecars (README, changelog, logo, versions) — not hand-edited |
+| `enrich/` | Registry-refreshed sidecars (README, changelog, logo, versions) — generated, not committed; the deploy rebuilds them |
 | `index.config.json` | Branding and the "add this index" block the site renders |
 | `index-policy.json` | Committed trust policy the gate reads: registry-host allowlist, reserved namespaces, trusted bots |
 | `dist/` | Build output — generated, not committed |

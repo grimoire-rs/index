@@ -18,3 +18,7 @@ __pycache__/
 .agent/
 .task/
 .claude/state
+
+# Registry sidecars: the pages deploy rebuilds them from the published enrich
+# plane. A committed copy goes stale and wins over the refresh.
+enrich/
