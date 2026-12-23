@@ -1,6 +1,6 @@
 {
-  "created": "2026-12-08T17:16:04+01:00",
-  "description": "hex guards at the tool call: the finalize lock, never merge or push the default branch, the discussion edit lock, goal-loop gate files, the gate daemon's files, host and ports, and the goal-loop Stop gate. Fails open outside hex projects; hardening above the hex spine checks, never the only enforcement.",
+  "created": "2026-12-23T17:45:51+01:00",
+  "description": "hex guards at the tool call: the finalize lock, never merge or push the default branch, the discussion edit lock, goal-loop gate files, the gate daemon's files, host and ports, container commands that hit the whole machine, and the goal-loop Stop gate. Fails open outside hex projects; hardening above the hex spine checks, never the only enforcement.",
   "kind": "hook",
   "name": "hex-guard",
   "owner": {
